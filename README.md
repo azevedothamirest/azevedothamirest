@@ -55,7 +55,7 @@ Quando uma dor se repete no dia a dia, vira ferramenta. O QA Scout é a primeira
 
 ### <img src="assets/icons/trajetoria.svg" width="22" height="22" align="top" alt=""> Trajetória
 
-Passei por **consultoria** (Accenture) e **fintech** (Grafeno) antes de ▒▒▒▒▒▒▒▒ <sub><i>carregando…</i></sub>
+Passei pela **Accenture** e pela **Grafeno** antes de ▒▒▒▒▒▒▒▒ <sub><i>carregando…</i></sub>
 
 
 ---

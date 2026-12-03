@@ -1,5 +1,0 @@
-python-telegram-bot[job-queue]>=21
-anthropic>=2.6
-httpx
-python-docx
-PyYAML

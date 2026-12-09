@@ -1,13 +1,12 @@
 <a href="https://azevedothamirest.github.io">
-  <img src="assets/banner-v2.svg" alt="Thamires Azevedo · @qa.thami" width="100%">
+  <img src="assets/banner-v3.svg" alt="Thamires Azevedo · QA Sênior · @qa.thami" width="100%">
 </a>
 
 <p align="center">
-  <a href="https://azevedothamirest.github.io"><img src="https://img.shields.io/badge/Portfólio-azevedothamirest.github.io-A78BFA?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1C1C1C" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/qathamiresazevedo"><img src="https://img.shields.io/badge/LinkedIn-qathamiresazevedo-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1C1C1C" alt="LinkedIn"></a>
-  <br>
-  <a href="https://www.instagram.com/qa.thami/"><img src="https://img.shields.io/badge/Instagram-@qa.thami%20·%20%2B15%20mil-A78BFA?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1C1C1C" alt="Instagram @qa.thami"></a>
-  <a href="mailto:azevedothamirest@gmail.com"><img src="https://img.shields.io/badge/E--mail-azevedothamirest@gmail.com-A78BFA?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1C1C1C" alt="E-mail"></a>
+  <a href="https://azevedothamirest.github.io"><img src="assets/contato/portfolio.svg" alt="Portfólio: azevedothamirest.github.io" width="24%"></a>
+  <a href="https://www.linkedin.com/in/qathamiresazevedo"><img src="assets/contato/linkedin.svg" alt="LinkedIn: qathamiresazevedo" width="24%"></a>
+  <a href="https://www.instagram.com/qa.thami/"><img src="assets/contato/instagram.svg" alt="Instagram: @qa.thami" width="24%"></a>
+  <a href="mailto:azevedothamirest@gmail.com"><img src="assets/contato/email.svg" alt="E-mail: azevedothamirest@gmail.com" width="24%"></a>
 </p>
 
 <br>

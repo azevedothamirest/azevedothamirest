@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="76" viewBox="0 0 290 76" role="img" aria-label="Portfólio: azevedothamirest.github.io">
+<defs><radialGradient id="g" cx="0%" cy="50%" r="80%"><stop offset="0" stop-color="#A78BFA" stop-opacity=".2"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="288" height="74" rx="16" fill="#0B0B0F" stroke="#A78BFA" stroke-opacity=".35" stroke-width="1.5"/>
+<rect x="1" y="1" width="288" height="74" rx="16" fill="url(#g)"/>
+<g transform="translate(14 14)"><rect width="48" height="48" rx="13" fill="#A78BFA" fill-opacity=".15" stroke="#A78BFA" stroke-opacity=".5"/><g fill="none" stroke="#A78BFA" stroke-width="2.2"><circle cx="24" cy="24" r="10"/><path d="M14 24h20M24 14c3.5 3 3.5 17 0 20M24 14c-3.5 3-3.5 17 0 20"/></g></g>
+<text x="76" y="33" font-size="16" font-weight="700" fill="#FAFAFA" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Portfólio</text>
+<text x="76" y="54" font-size="12.5" fill="#A78BFA" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">azevedothamirest.github.io</text>
+<text x="272" y="44" text-anchor="end" font-size="18" fill="#A78BFA" fill-opacity=".8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">↗</text>
+</svg>

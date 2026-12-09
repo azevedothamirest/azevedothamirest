@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="QA Scout">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="310" viewBox="0 0 840 310" role="img" aria-label="QA Scout">
 <defs><radialGradient id="g" cx="0%" cy="0%" r="80%"><stop offset="0" stop-color="#3DF5A7" stop-opacity=".22"/><stop offset="1" stop-color="#3DF5A7" stop-opacity="0"/></radialGradient><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#3DF5A7"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
-<rect x="1" y="1" width="838" height="248" rx="18" fill="#0B0B0F" stroke="#2A2A33" stroke-width="1.5"/>
-<rect x="1" y="1" width="838" height="248" rx="18" fill="url(#g)"/>
+<rect x="1" y="1" width="838" height="308" rx="18" fill="#0B0B0F" stroke="#2A2A33" stroke-width="1.5"/>
+<rect x="1" y="1" width="838" height="308" rx="18" fill="url(#g)"/>
 <rect x="28" y="1" width="784" height="3" rx="1.5" fill="url(#b)"/>
 <g transform="translate(28 30)"><svg width="48" height="48" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#0F2B33"/><circle cx="32" cy="32" r="25" fill="none" stroke="#296F82" stroke-width="4.3"/><circle cx="32" cy="32" r="15" fill="none" stroke="#1B4E5C" stroke-width="2.6"/><path d="M32 12 L38.5 32 L32 52 L25.5 32 Z" fill="#06171C" opacity=".75" transform="translate(1.8 2.4) rotate(40 32 32)"/><g transform="rotate(40 32 32)"><path d="M32 12 L38.5 32 L32 52 L25.5 32 Z" fill="#296F82"/><path d="M32 32 L38.5 32 L32 52 Z" fill="#8AE3D7"/></g></svg></g>
 <text x="88" y="55" font-size="24" font-weight="700" fill="#F4F4F5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">QA Scout</text>
@@ -13,5 +13,9 @@
 <rect x="132.0" y="202" width="96" height="26" rx="13" fill="#2EAD33" fill-opacity=".14" stroke="#2EAD33" stroke-opacity=".5"/><text x="180" y="219.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#2EAD33" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Playwright</text>
 <rect x="236.0" y="202" width="111" height="26" rx="13" fill="#D97757" fill-opacity=".14" stroke="#D97757" stroke-opacity=".5"/><text x="291" y="219.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#D97757" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">MCP · Claude</text>
 <rect x="354.8" y="202" width="103" height="26" rx="13" fill="#60A5FA" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".5"/><text x="406" y="219.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#60A5FA" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Manifest V3</text>
-<text x="812" y="220" text-anchor="end" font-size="13" fill="#71717A" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">ver no GitHub →</text>
+
+<line x1="28" y1="246" x2="812" y2="246" stroke="#2A2A33"/>
+<rect x="28" y="262" width="250" height="30" rx="8" fill="#3DF5A7"/><text x="153" y="282" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0B0B0F" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">⬇  Instalar na Chrome Web Store</text>
+<rect x="290" y="262" width="150" height="30" rx="8" fill="none" stroke="#3DF5A7" stroke-opacity=".7"/><text x="365" y="282" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3DF5A7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">▶  Ver a demo</text>
+<text x="812" y="282" text-anchor="end" font-size="13" fill="#71717A" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">azevedothamirest.github.io/qa-scout →</text>
 </svg>

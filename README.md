@@ -59,11 +59,7 @@ Ensino QA para quem está começando, do jeito que eu queria ter aprendido: **+1
 Quando uma dor se repete no dia a dia, vira ferramenta. Todas gratuitas, de código aberto e feitas para quem testa.
 
 <p align="center">
-  <a href="https://github.com/azevedothamirest/qa-scout"><img src="assets/projetos/qa-scout.svg" alt="QA Scout: extensão do Chrome para teste exploratório" width="100%"></a>
-</p>
-<p align="center">
-  <a href="https://chromewebstore.google.com/detail/qa-scout/goffncpkhonlejcokjgiobomlpiefpin"><img src="https://img.shields.io/badge/Instalar-Chrome%20Web%20Store-3DF5A7?style=for-the-badge&logo=googlechrome&logoColor=3DF5A7&labelColor=1C1C1C" alt="Instalar na Chrome Web Store"></a>
-  <a href="https://azevedothamirest.github.io/qa-scout/"><img src="https://img.shields.io/badge/Ver-a%20demo-3DF5A7?style=for-the-badge&logo=githubpages&logoColor=3DF5A7&labelColor=1C1C1C" alt="Ver a demo"></a>
+  <a href="https://azevedothamirest.github.io/qa-scout/"><img src="assets/projetos/qa-scout.svg" alt="QA Scout: extensão do Chrome para teste exploratório" width="100%"></a>
 </p>
 <p align="center">
   <a href="https://github.com/azevedothamirest/quality-lens"><img src="assets/projetos/quality-lens.svg" alt="Quality Lens: painel de qualidade para times de QA" width="49%"></a>

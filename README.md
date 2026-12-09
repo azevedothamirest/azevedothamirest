@@ -58,27 +58,17 @@ Ensino QA para quem está começando, do jeito que eu queria ter aprendido: **+1
 
 Quando uma dor se repete no dia a dia, vira ferramenta. Todas gratuitas, de código aberto e feitas para quem testa.
 
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4><img src="assets/icons/scout-logo.svg" width="20" height="20" align="top" alt=""> <a href="https://github.com/azevedothamirest/qa-scout">QA Scout</a> <img src="https://img.shields.io/badge/beta-3DF5A7?style=flat-square" alt="Beta" align="top"> <img src="https://img.shields.io/badge/no%20ar-Chrome%20Web%20Store-1FD65F?style=flat-square&labelColor=1C1C1C" alt="No ar na Chrome Web Store" align="top"></h4>
-      <p>Extensão do Chrome para teste exploratório (SBTM): organiza a sessão, captura cliques e erros sozinha e entrega o relatório pronto. Tem servidor MCP em que o Claude conduz a sessão, e 4 idiomas.</p>
-      <sub><a href="https://chromewebstore.google.com/detail/qa-scout/goffncpkhonlejcokjgiobomlpiefpin">Chrome Web Store</a> · <a href="https://azevedothamirest.github.io/qa-scout/">abrir o app</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📊 <a href="https://github.com/azevedothamirest/quality-lens">Quality Lens</a></h4>
-      <p>Painel de qualidade para times de QA: retrabalho, bugs em produção, alertas automáticos e relatórios. Integra com Jira, Trello e Azure DevOps.</p>
-      <sub>React · TypeScript</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/azevedothamirest/Bot-vagas-telegram">Bot de Vagas no Telegram</a></h4>
-      <p>Busca vagas em 5 sites, dá nota de compatibilidade com o seu perfil e manda no Telegram só as que valem a pena.</p>
-      <sub>Python · Telegram</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/azevedothamirest/qa-scout"><img src="assets/projetos/qa-scout.svg" alt="QA Scout: extensão do Chrome para teste exploratório" width="100%"></a>
+</p>
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/qa-scout/goffncpkhonlejcokjgiobomlpiefpin"><img src="https://img.shields.io/badge/Instalar-Chrome%20Web%20Store-3DF5A7?style=for-the-badge&logo=googlechrome&logoColor=3DF5A7&labelColor=1C1C1C" alt="Instalar na Chrome Web Store"></a>
+  <a href="https://azevedothamirest.github.io/qa-scout/"><img src="https://img.shields.io/badge/Ver-a%20demo-3DF5A7?style=for-the-badge&logo=githubpages&logoColor=3DF5A7&labelColor=1C1C1C" alt="Ver a demo"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/azevedothamirest/quality-lens"><img src="assets/projetos/quality-lens.svg" alt="Quality Lens: painel de qualidade para times de QA" width="49%"></a>
+  <a href="https://github.com/azevedothamirest/Bot-vagas-telegram"><img src="assets/projetos/bot-vagas.svg" alt="Bot de Vagas no Telegram" width="49%"></a>
+</p>
 
 ---
 

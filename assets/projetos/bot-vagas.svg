@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="250" viewBox="0 0 412 250" role="img" aria-label="Bot de Vagas">
+<defs><radialGradient id="g" cx="0%" cy="0%" r="80%"><stop offset="0" stop-color="#A78BFA" stop-opacity=".22"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+<rect x="1" y="1" width="410" height="248" rx="18" fill="#0B0B0F" stroke="#2A2A33" stroke-width="1.5"/>
+<rect x="1" y="1" width="410" height="248" rx="18" fill="url(#g)"/>
+<rect x="28" y="1" width="356" height="3" rx="1.5" fill="url(#b)"/>
+<g transform="translate(28 30)"><rect width="48" height="48" rx="14" fill="#A78BFA" fill-opacity=".16" stroke="#A78BFA" stroke-opacity=".45"/><g fill="none" stroke="#A78BFA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="17" width="24" height="18" rx="5"/><path d="M24 17v-5"/><circle cx="24" cy="11" r="1.6" fill="#A78BFA"/><circle cx="19" cy="25" r="1.8" fill="#A78BFA"/><circle cx="29" cy="25" r="1.8" fill="#A78BFA"/><path d="M20 30h8"/></g></g>
+<text x="88" y="55" font-size="24" font-weight="700" fill="#F4F4F5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Bot de Vagas</text>
+<text x="88" y="78" font-size="13.5" fill="#A78BFA" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Telegram · caçador de vagas pessoal</text>
+<text x="28" y="118" font-size="15" fill="#B4B4BD" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Busca em 5 sites, dá nota de 0 a 100</text>
+<text x="28" y="141" font-size="15" fill="#B4B4BD" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">comparando com o seu perfil e manda só</text>
+<text x="28" y="164" font-size="15" fill="#B4B4BD" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">as vagas que valem a pena.</text>
+<rect x="28" y="202" width="66" height="26" rx="13" fill="#3776AB" fill-opacity=".14" stroke="#3776AB" stroke-opacity=".5"/><text x="61" y="219.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#3776AB" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Python</text>
+<rect x="102.4" y="202" width="81" height="26" rx="13" fill="#26A5E4" fill-opacity=".14" stroke="#26A5E4" stroke-opacity=".5"/><text x="143" y="219.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#26A5E4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Telegram</text>
+<rect x="191.60000000000002" y="202" width="66" height="26" rx="13" fill="#A1A1AA" fill-opacity=".14" stroke="#A1A1AA" stroke-opacity=".5"/><text x="225" y="219.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#A1A1AA" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">SQLite</text>
+<text x="384" y="220" text-anchor="end" font-size="13" fill="#71717A" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">ver no GitHub →</text>
+</svg>

@@ -24,7 +24,7 @@ Também gosto de dividir o que aprendo: assim nasceram o **[@qa.thami](https://w
 
 <br>
 
-<img src="assets/secoes/numeros.svg" alt="7 anos em QA, mais de 15 mil seguidores, 5 palestras, 1 e-book e 3 ferramentas open source" width="100%">
+<img src="assets/secoes/numeros-v2.svg" alt="7 anos em QA, mais de 15 mil seguidores, 5 palestras, 1 e-book e 4 projetos open source" width="100%">
 
 <br><br>
 
@@ -36,7 +36,7 @@ Também gosto de dividir o que aprendo: assim nasceram o **[@qa.thami](https://w
 
 <h2><img src="assets/icons/projetos.svg" width="26" height="26" align="top" alt=""> O que eu construo</h2>
 
-Quando uma dor se repete no dia a dia, vira ferramenta. **Todas gratuitas, de código aberto e feitas para quem testa.**
+Quando uma dor se repete no dia a dia, vira ferramenta. **Tudo gratuito, de código aberto e feito para a comunidade de QA.**
 
 <p align="center">
   <a href="https://azevedothamirest.github.io/qa-scout/"><img src="assets/projetos/qa-scout-v2.svg" alt="QA Scout: extensão do Chrome para teste exploratório" width="100%"></a>
@@ -44,6 +44,9 @@ Quando uma dor se repete no dia a dia, vira ferramenta. **Todas gratuitas, de c�
 <p align="center">
   <a href="https://github.com/azevedothamirest/quality-lens"><img src="assets/projetos/quality-lens.svg" alt="Quality Lens: painel de qualidade para times de QA" width="49%"></a>
   <a href="https://github.com/azevedothamirest/Bot-vagas-telegram"><img src="assets/projetos/bot-vagas.svg" alt="Bot de Vagas no Telegram" width="49%"></a>
+</p>
+<p align="center">
+  <a href="https://azevedothamirest.github.io/banco-de-talentos-QA/"><img src="assets/projetos/banco-talentos.svg" alt="Banco de talentos de QA: vitrine gratuita de profissionais de QA em busca de vaga" width="100%"></a>
 </p>
 
 <br>

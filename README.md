@@ -29,7 +29,7 @@ Também gosto de dividir o que aprendo: assim nasceram o **[@qa.thami](https://w
 
 <h2><img src="assets/icons/trajetoria.svg" width="26" height="26" align="top" alt=""> Trajetória</h2>
 
-<img src="assets/secoes/trajetoria.svg" alt="Trajetória: autodidata, Accenture, Grafeno e hoje QA Sênior" width="100%">
+<img src="assets/secoes/trajetoria.svg" alt="Trajetória: autodidata, Analista de Testes na Accenture, QA Júnior a Sênior na Grafeno e hoje QA Sênior" width="100%">
 
 <br><br>
 
